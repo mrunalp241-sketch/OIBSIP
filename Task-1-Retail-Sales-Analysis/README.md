@@ -1,24 +1,31 @@
+
 # Retail Sales Data Analysis
 
 ## Project Overview
-This project focuses on analyzing retail sales data using Python.
+This project analyzes retail sales data using Python to understand sales trends and customer purchasing behavior.
 
 ## Tools & Technologies
-- Python
-- Pandas
-- Matplotlib
-- Data Analysis
+ Python
+ Pandas
+ NumPy
+ Matplotlib
+ VS Code
 
-## Project Files
-- retail_sale_data.py
-- retail_sales_dataset.csv
-- cleaned_retail_sales.csv
-- category_sales.png
-- gender_sales.png
-- monthly_sales.png
+## Dataset Information
+ Total Records: 1000
+ Total Columns: 9
 
-## Objective
-To analyze retail sales data and understand sales patterns, product categories, gender-wise sales, and monthly sales trends.
+## Tasks Performed
+1. Data Loading
+2. Data Cleaning
+3. Missing Value Checking
+4. Duplicate Record Checking
+5. Gender-wise Sales Analysis
+6. Category-wise Sales Analysis
+7. Monthly Sales Analysis
+8. Customer Analysis
+9. Data Visualization
+10. Business Insights
 
-## Conclusion
-This project helps understand retail sales performance through data analysis and visualization.
+## Project Outcome
+Analyzed retail sales data to identify sales trends, customer behavior, and product category performance.
